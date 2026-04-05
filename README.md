@@ -11,28 +11,31 @@ and a Tableau dashboard for exploring the final results.
 
 ## How to Reproduce the Workflow
 
-### 1. Install dependencies
+### 1. Download dataset
+download the US Accidents(2016-2023) dataset from kaggle and place it in the data_raw folder
+
+### 2. Install dependencies
 pip install pandas numpy scikit-learn seaborn matplotlib joblib
 
 
-### 2. Run the cleaning notebook  
+### 3. Run the cleaning notebook  
 `loading_and_cleaning.ipynb`  
 
-### 3. Run EDA  
+### 4. Run EDA  
 `EDA.ipynb`  
 
-### 4.  Run Feature engineering  
+### 5.  Run Feature engineering  
 `feature_engineering.ipynb`  
 
-### 5. Run Clustering  
+### 6. Run Clustering  
 `clustering.ipynb`  
 
 
-### 6. Run SQL   
+### 7. Run SQL   
 `SQL.ipynb`  
 
 
-### 7. Tableau  
+### 8. Tableau  
 Load `accidents_with_clusters.csv` into Tableau
 
 
