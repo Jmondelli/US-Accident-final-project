@@ -12,7 +12,11 @@ and a Tableau dashboard for exploring the final results.
 ## How to Reproduce the Workflow
 
 ### 1. Download dataset
-download the US Accidents(2016-2023) dataset from kaggle and place it in the data_raw folder
+Due to file size limits, the raw and cleaned datasets are **not included** in
+this repository or Canvas submission.
+
+download the US Accidents(2016-2023) dataset from kaggle:
+Place it in the data_raw folder and ensure it is called 'US_Accidents.csv'
 
 ### 2. Install dependencies
 pip install pandas numpy scikit-learn seaborn matplotlib joblib
